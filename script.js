@@ -9,7 +9,7 @@ const lessonOrdinals = [
 
 const lessonTitles = Array.from({ length: 64 }, (_, index) => {
   const lessonOrdinal = lessonOrdinals[Math.floor(index / 2)];
-  const titleType = index % 2 === 0 ? 'قصة' : 'أنشودة';
+  const titleType = index % 2 === 0 ? 'فيديو' : 'فيديو';
   return `${titleType} الدرس ${lessonOrdinal}`;
 });
 
