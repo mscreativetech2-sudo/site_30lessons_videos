@@ -23,8 +23,7 @@ const lessonVideos = [
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Nasheed3.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/story4.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Nasheed4.mp4',
-
- 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/story5.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/story5.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Nasheed5.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/story6.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Nasheed6.mp4',
@@ -32,9 +31,6 @@ const lessonVideos = [
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Nasheed7.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/story8.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Nasheed8.mp4',
-
-
-
 
   ...Array.from({ length: 61 }, (_, index) => `https://example.com/videos/lesson-${String(index + 4).padStart(2, '0')}.mp4`)
 ];
