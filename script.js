@@ -15,6 +15,7 @@ const lessonTitles = Array.from({ length: 64 }, (_, index) => {
 
 // استبدل روابط example.com بروابط الفيديوهات الحقيقية عند إضافتها.
 const lessonVideos = [
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.1/default.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story1.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Nasheed1.mp4',
   
