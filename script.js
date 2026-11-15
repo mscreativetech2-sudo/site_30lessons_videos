@@ -13,14 +13,10 @@ const lessonTitles = Array.from({ length: 64 }, (_, index) => {
   return `${titleType} الدرس ${lessonOrdinal}`;
 });
 
-// استبدل روابط example.com بروابط الفيديوهات الحقيقية عند إضافتها.
 const lessonVideos = [
-  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.1/default.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story1.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Nasheed1.mp4',
-  
-
-  ...Array.from({ length: 61 }, (_, index) => `https://example.com/videos/lesson-${String(index + 4).padStart(2, '0')}.mp4`)
+  ...Array(62).fill('')
 ];
 
 function getLessonNumber() {
@@ -59,16 +55,23 @@ function renderVideoPlayer() {
   if (!player) return;
 
   const lessonNumber = getLessonNumber();
-  const videoUrl = lessonVideos[lessonNumber - 1];
-  const isPlaceholderUrl = videoUrl.startsWith('https://example.com/');
+  const videoUrl = lessonVideos[lessonNumber - 1] || '';
 
-  if (isPlaceholderUrl) {
+  if (!videoUrl) {
+    player.pause();
+    player.removeAttribute('src');
     player.hidden = true;
+    player.load();
     return;
   }
 
+  player.addEventListener('error', () => {
+    console.error(`تعذّر تحميل فيديو الدرس ${lessonNumber}.`, player.error);
+  }, { once: true });
+
   player.src = videoUrl;
   player.hidden = false;
+  player.load();
 }
 
 renderLessons();
