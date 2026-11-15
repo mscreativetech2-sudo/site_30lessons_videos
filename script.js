@@ -15,7 +15,31 @@ const lessonTitles = Array.from({ length: 64 }, (_, index) => {
 
 const lessonVideos = [
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story1.mp4',
-  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Nasheed1.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed1.mp4',
+ 
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story2.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed2.mp4',
+ 
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story3.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed3.mp4',
+
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story4.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed4.mp4',
+
+
+ 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story5.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed5.mp4',
+
+ 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story6.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed6.mp4',
+
+ 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story7.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed7.mp4',
+
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story8.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed8.mp4',
+
+ 
   ...Array(62).fill('')
 ];
 
