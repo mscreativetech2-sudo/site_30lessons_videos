@@ -39,7 +39,19 @@ const lessonVideos = [
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story8.mp4',
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed8.mp4',
 
- 
+ 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story9.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed9.mp4',
+
+
+ 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story10.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed10.mp4',
+
+ 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story11.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed11.mp4',
+
+ 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story12.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed12.mp4',
+
   ...Array(62).fill('')
 ];
 
