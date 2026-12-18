@@ -53,14 +53,17 @@ const lessonVideos = [
   'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/nasheed12.mp4',
 
 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story13.mp4',
+'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story13.mp4',
 
+'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story14.mp4',
 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story14.mp4',
 
 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story15.mp4',
+  'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story15.mp4',
   
 
 'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story16.mp4',
-
+'https://github.com/mscreativetech2-sudo/site_30lessons_videos/releases/download/v1.0.0/Story16.mp4',
 
 
 
